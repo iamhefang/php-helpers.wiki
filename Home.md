@@ -1,1 +1,3 @@
-Welcome to the php-helpers wiki!
+# php-helpers API文档
+
+## StringHelper
